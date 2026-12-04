@@ -1,13 +1,13 @@
 {
-  "latest": "2026-12-03",
+  "latest": "2026-12-04",
   "completed_targets": 8,
   "total_targets": 8,
   "loaded": [
     {
       "status": "loaded",
       "rows": 167,
-      "date": "2026-11-03",
-      "sha": "510b52ed9562b6d1d071ae81719c0af07d8a698ea8bd4bd61254ed0ec688425c"
+      "date": "2026-11-04",
+      "sha": "131f28a1758583ac784ccb64d5fc2ea8e5134f66b0b516efb2f43fa776ba1b37"
     }
   ],
   "errors": [],
