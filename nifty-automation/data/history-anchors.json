@@ -1,15 +1,8 @@
 {
-  "latest": "2026-12-07",
+  "latest": "2026-12-08",
   "completed_targets": 8,
   "total_targets": 8,
-  "loaded": [
-    {
-      "status": "loaded",
-      "rows": 167,
-      "date": "2026-11-06",
-      "sha": "dda38fe8067ee97f11050bcb9b814d003da60145a76575a087df6e9e30dd28b7"
-    }
-  ],
+  "loaded": [],
   "errors": [],
   "unavailable_files": [
     "https://niftyindices.com/Daily_Snapshot/ind_close_all_15112024.csv",
