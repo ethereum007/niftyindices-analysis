@@ -1,10 +1,11 @@
 {
-  "latest": "2026-12-09",
+  "latest": "2026-12-10",
   "completed_targets": 8,
   "total_targets": 8,
   "loaded": [],
   "errors": [],
   "unavailable_files": [
+    "https://niftyindices.com/Daily_Snapshot/ind_close_all_10112026.csv",
     "https://niftyindices.com/Daily_Snapshot/ind_close_all_15112024.csv",
     "https://niftyindices.com/Daily_Snapshot/ind_close_all_19112021.csv",
     "https://niftyindices.com/Daily_Snapshot/ind_close_all_20102026.csv",
