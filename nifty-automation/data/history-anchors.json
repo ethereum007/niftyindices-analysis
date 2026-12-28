@@ -1,5 +1,5 @@
 {
-  "latest": "2026-12-24",
+  "latest": "2026-12-28",
   "completed_targets": 8,
   "total_targets": 8,
   "loaded": [],
@@ -13,6 +13,7 @@
     "https://niftyindices.com/Daily_Snapshot/ind_close_all_20112024.csv",
     "https://niftyindices.com/Daily_Snapshot/ind_close_all_22102025.csv",
     "https://niftyindices.com/Daily_Snapshot/ind_close_all_24112026.csv",
+    "https://niftyindices.com/Daily_Snapshot/ind_close_all_26062026.csv",
     "https://niftyindices.com/Daily_Snapshot/ind_close_all_27112023.csv"
   ]
 }
